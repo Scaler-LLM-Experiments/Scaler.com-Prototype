@@ -1,0 +1,22 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-workspace
+.sublime-project
+
+# Backup files
+*.backup
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+.cache/
